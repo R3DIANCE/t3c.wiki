@@ -1,10 +1,8 @@
 Before doing Cinematics, DONT do slowmotion in GAME BUGS! and think of what kind of shot you want to do:
 
-* Shots Sizes: HTTPS://GYAZO.COM/29BBEF812C333A83BAE6A171BCDFBFC5
+Shots Sizes: * HTTPS://GYAZO.COM/29BBEF812C333A83BAE6A171BCDFBFC5
  
-More in Depth Cinematics:
-
-* HTTPS://YOUTU.BE/IWQQGZH9EYE
+More in Depth Cinematics: * HTTPS://YOUTU.BE/IWQQGZH9EYE
  
 If you are planning to do IRL or even editing video games, dont use noise in your edits, youtube will eat the shit out of your video...
 For yourself use with noise, but for youtube upload a version without noise.
