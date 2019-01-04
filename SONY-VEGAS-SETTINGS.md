@@ -2,7 +2,6 @@ Project Settings:
 
 * HTTP://PRNTSCR.COM/H0GQZ
 * HTTP://PRNTSCR.COM/H0GR68
-*  
 
 Exportation Settings:
 
