@@ -1,1 +1,1 @@
-![](https://imgur.com/a/JtYAb46#cjSAjiP)
+<a href="//imgur.com/JtYAb46">T3C Game scopes</a>
