@@ -1,16 +1,16 @@
 AFTER EFFECTS:
 
-BLACK BARS [ON TOP OF EVERYTHING]
-LYRICS [its not necessary]
-VFX [noise, damage]
-RSMB
-VFX [BCC Magic Sharp,glow,cc]
-PANCROP
-VFX [particular, 3D]
-FOOTAGE
-DOF
-GREENSCREEN
-WORLD
+1. BLACK BARS [ON TOP OF EVERYTHING]
+1. LYRICS [its not necessary]
+1. VFX [noise, damage]
+1. RSMB
+1. VFX [BCC Magic Sharp,glow,cc]
+1. PANCROP
+1. VFX [particular, 3D]
+1. FOOTAGE
+1. DOF
+1. GREENSCREEN
+1. WORLD
  
 
 SONY VEGAS:
