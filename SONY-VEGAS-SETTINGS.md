@@ -1,0 +1,16 @@
+Project Settings:
+
+* HTTP://PRNTSCR.COM/H0GQZ
+* HTTP://PRNTSCR.COM/H0GR68
+*  
+
+Exportation Settings:
+
+* HTTP://PRNTSCR.COM/H0GRCC
+* HTTP://PRNTSCR.COM/H0GRF1
+* HTTP://PRNTSCR.COM/H0GRJN
+ 
+
+Exportation Setting for YT:
+
+* HTTP://BIT.LY/2SFSBEL
